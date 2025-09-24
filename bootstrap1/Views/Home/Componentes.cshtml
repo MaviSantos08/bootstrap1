@@ -1,0 +1,57 @@
+﻿@{
+    ViewData["Title"] = "Modais";
+}
+<div class="container mt-4">
+
+    <h1 class="mb-4">Exemplo de Modal Estático</h1>
+    <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exemploModal">
+        Abrir Modal de Exemplo
+    </button>
+    <div class="modal fade" id="exemploModal" tabindex="-1" aria-labelledby="exemploModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+
+                    <h5 class="modal-title" id="exemploModalLabel">Título do Modal</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+
+                </div>
+
+                @* <div class="modal-body">
+
+                    Aqui vai o conteúdo principal do seu modal. Pode ser um texto, um formulário, uma imagem, etc.
+                    <br /><br />
+					<p>Este conteúdo foi carregado junto com a página.</p>
+
+                </div> *@
+
+                <div class="modal-body">
+                    <form>
+                        <div class="mb-3">
+                            <label for="nome" class="form-label">Seu Nome</label>
+                            <input type="text" class="form-control" id="nome">
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Seu E-mail</label>
+                            <input type="email" class="form-control" id="email">
+                        </div>
+
+                        <div class="mb-3">
+
+                            <label for="mensagem" class="form-label">Mensagem</label>
+
+                            <textarea class="form-control" id="mensagem" rows="3"></textarea>
+                        </div>
+                    </form>
+                </div>
+                <div class="modal-footer">
+
+                    <button type="button" class="btn btn-" data-bs-dismiss="modal">Fechar</button>
+                    <button type="button" class="btn btn-primary">Salvar Mudanças</button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</div>    
